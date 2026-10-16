@@ -1,6 +1,6 @@
 cask "peek" do
   version "0.1.0"
-  sha256 "036d1ce1e063d224eb163ff94ebd1899079c367ecb71e5e96bb88d1564c4bdf5"
+  sha256 "473eefc97ac0d2d4acb01992d4a4b94b7061d63f28eba3158ebbf08dd65b9b37"
 
   url "https://github.com/yanghuanrong/Peek/releases/download/v#{version}/Peek-#{version}.dmg"
   name "Peek"
