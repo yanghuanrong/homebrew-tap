@@ -1,6 +1,6 @@
 cask "dockbar" do
-  version "0.2.0"
-  sha256 "324b9e37f7200021dbb66cc80332a670fc9f4c9e892384d86c56d945349fdc9d"
+  version "0.3.0"
+  sha256 "d483c969abc0c34383731833022f5e915dc4dc4825937401bfad1931719e4e05"
 
   url "https://github.com/yanghuanrong/DockBar/releases/download/v#{version}/DockBar-#{version}.dmg"
   name "DockBar"
